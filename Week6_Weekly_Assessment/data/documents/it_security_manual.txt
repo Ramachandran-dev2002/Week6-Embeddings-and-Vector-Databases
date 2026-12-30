@@ -1,0 +1,7 @@
+IT SECURITY MANUAL
+
+Password management
+Use a unique password for company systems. If a password is forgotten, use the account recovery page or contact the IT help desk. Never share passwords or verification codes.
+
+Network access
+Remote employees must connect through the approved company VPN. Report suspicious emails and security incidents immediately.
